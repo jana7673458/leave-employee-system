@@ -1,0 +1,183 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: #f3f6fb;
+    margin: 0;
+    padding: 0;
+    color: #263445;
+}
+
+header {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+}
+
+header p {
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.balance-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+.balance-card p {
+    color: #16865b;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.requests-section,
+.form-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #243b55;
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border-bottom: 1px solid #e1e6ed;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #eaf0f7;
+}
+
+.status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status-pending {
+    background-color: #fff1c7;
+    color: #956400;
+}
+
+.status-approved {
+    background-color: #d7f5e5;
+    color: #167447;
+}
+
+.status-rejected {
+    background-color: #ffe0e0;
+    color: #b42323;
+}
+
+.request-link,
+button {
+    display: inline-block;
+    background-color: #1676c5;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.request-link:hover,
+button:hover {
+    background-color: #105b99;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5e0;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1676c5;
+}
+
+.form-section button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.form-section a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #1676c5;
+    text-decoration: none;
+}
+
+#confirmation {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    .requests-section,
+    .form-section {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
