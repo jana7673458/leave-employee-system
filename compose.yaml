@@ -1,0 +1,7 @@
+services:
+  leave-system:
+    build: .
+    container_name: leave-management-system
+    ports:
+      - "8080:80"
+    restart: unless-stopped
