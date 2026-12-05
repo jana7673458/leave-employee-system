@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقديم طلب إجازة</title>
+    <link rel="stylesheet" href="employee.css">
+</head>
+<body>
+
+    <header>
+        <h1>تقديم طلب إجازة</h1>
+        <p>يرجى تعبئة جميع البيانات المطلوبة</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+
+            <form id="leaveForm">
+
+                <label for="employeeName">اسم الموظف</label>
+                <select id="employeeName" required>
+                    <option value="">اختر اسم الموظف</option>
+                </select>
+
+                <label for="leaveType">نوع الإجازة</label>
+                <select id="leaveType" required>
+                    <option value="">اختر نوع الإجازة</option>
+                    <option value="Annual Leave">إجازة سنوية</option>
+                    <option value="Sick Leave">إجازة مرضية</option>
+                    <option value="Emergency Leave">إجازة اضطرارية</option>
+                </select>
+
+                <label for="startDate">تاريخ بداية الإجازة</label>
+                <input type="date" id="startDate" required>
+
+                <label for="endDate">تاريخ نهاية الإجازة</label>
+                <input type="date" id="endDate" required>
+
+                <label for="reason">سبب الإجازة</label>
+                <textarea id="reason" rows="4" required></textarea>
+
+                <button type="submit">إرسال طلب الإجازة</button>
+
+                <p id="confirmation" role="status"></p>
+
+            </form>
+
+            <a href="employee.html">العودة إلى لوحة الموظف</a>
+
+        </section>
+    </main>
+
+    <script src="database.js"></script>
+    <script src="employee.js"></script>
+
+</body>
+</html>
