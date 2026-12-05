@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة الموارد البشرية</title>
+    <link rel="stylesheet" href="hr.css">
+</head>
+<header>
+    <h1>لوحة تحكم الموارد البشرية</h1>
+    <p>إدارة ومتابعة جميع طلبات الإجازات</p>
+</header>
+
+<main>
+    <section class="statistics">
+        <div class="stat-card total">
+            <h3>إجمالي الطلبات</h3>
+            <p id="totalRequests">0</p>
+        </div>
+
+        <div class="stat-card pending">
+            <h3>الطلبات المعلقة</h3>
+            <p id="pendingRequests">0</p>
+        </div>
+
+        <div class="stat-card approved">
+            <h3>الطلبات المقبولة</h3>
+            <p id="approvedRequests">0</p>
+        </div>
+
+        <div class="stat-card rejected">
+            <h3>الطلبات المرفوضة</h3>
+            <p id="rejectedRequests">0</p>
+        </div>
+    </section>
+
+    <section class="requests-section">
+        <h2>سجل طلبات الإجازات</h2>
+
+        <div class="filter-section">
+            <label for="statusFilter">تصفية حسب الحالة:</label>
+            <select id="statusFilter">
+                <option value="All">جميع الطلبات</option>
+                <option value="Pending">معلقة</option>
+                <option value="Approved">مقبولة</option>
+                <option value="Rejected">مرفوضة</option>
+            </select>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>رقم الطلب</th>
+                        <th>اسم الموظف</th>
+                        <th>نوع الإجازة</th>
+                        <th>تاريخ البداية</th>
+                        <th>تاريخ النهاية</th>
+                        <th>السبب</th>
+                        <th>الحالة</th>
+                    </tr>
+                </thead>
+                <tbody id="requestsTable"></tbody>
+            </table>
+        </div>
+
+        <p id="emptyMessage" hidden>لا توجد طلبات لعرضها.</p>
+    </section>
+</main>
+
+<script src="database.js"></script>
+<script src="hr.js"></script>
