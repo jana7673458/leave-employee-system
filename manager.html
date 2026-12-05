@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manager Dashboard</title>
+    <link rel="stylesheet" href="manager.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Employee Leave Request System</h1>
+        <div class="manager-info">
+            <span>Direct Manager</span>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <h2>Manager Dashboard</h2>
+        <p class="subtitle">Manage and review employee leave requests.</p>
+
+        <!-- Statistics -->
+        <section class="statistics">
+
+            <div class="card">
+                <h3>Total Requests</h3>
+                <p id="totalRequests">0</p>
+            </div>
+
+            <div class="card pending">
+                <h3>Pending</h3>
+                <p id="pendingRequests">0</p>
+            </div>
+
+            <div class="card approved">
+                <h3>Approved</h3>
+                <p id="approvedRequests">0</p>
+            </div>
+
+            <div class="card rejected">
+                <h3>Rejected</h3>
+                <p id="rejectedRequests">0</p>
+            </div>
+
+        </section>
+
+        <!-- Requests Table -->
+        <section class="requests-section">
+
+            <h2>Leave Requests</h2>
+            <div class="search-container">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search by employee name..."
+    >
+</div>
+            <div class="filter-container">
+    <label for="statusFilter">Filter by Status:</label>
+
+    <select id="statusFilter">
+        <option value="All">All Requests</option>
+        <option value="Pending">Pending</option>
+        <option value="Approved">Approved</option>
+        <option value="Rejected">Rejected</option>
+    </select>
+</div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Employee</th>
+                            <th>Leave Type</th>
+                            <th>Start Date</th>
+                            <th>End Date</th>
+                            <th>Reason</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="requestsTable">
+                        <!-- Requests will appear here -->
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="database.js"></script>
+<script src="manager.js"></script>
+
+</body>
+</html>
